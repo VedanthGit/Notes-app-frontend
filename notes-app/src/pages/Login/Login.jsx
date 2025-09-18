@@ -49,7 +49,7 @@ const Login = () => {
 			) {
 				setError(error.response.data.message);
 			} else {
-				setError("An unexpected error occurred. PLease try again.");
+				setError("error occurred. PLease try again.");
 			}
 		}
 	};
